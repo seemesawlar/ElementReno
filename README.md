@@ -1,8 +1,8 @@
 # ElementReno — Construction Website
 
-This repository contains a modern, responsive two-page website for ElementReno — a fictional construction
-and building services company. The project demonstrates responsive HTML layout, flexbox usage, and a
-clean, maintainable CSS design system.
+This repository contains a modern, responsive two-page website for ElementReno — a specialist in
+basement development, home renovations, and accessory buildings (dens and sheds). The project
+demonstrates responsive HTML layout, flexbox usage, and a clean, maintainable CSS design system.
 
 ## Overview
 
