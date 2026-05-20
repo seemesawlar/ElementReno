@@ -1,0 +1,722 @@
+:root {
+    --dark: #1b2730;
+    --accent: #f08c00;
+    --tiles: #f6f6f6;
+    --white: #ffffff;
+}
+
+/* Typography */
+body {
+    background-color: var(--white);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+        sans-serif;
+    color: var(--dark);
+}
+
+p {
+    font: 1rem;
+    color: var(--dark);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--dark);
+    font-weight: bold;
+}
+
+h1,
+h4 {
+    font-size: 3.125rem;
+    height: 3.125rem;
+}
+
+h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    width: 100%;
+}
+
+h3 {
+    font-size: 1.125rem;
+    font-weight: bold;
+    color: var(--dark);
+    height: 1.5625rem;
+}
+
+
+a {
+    border-radius: .625rem;
+    display: block;
+    margin-top: .8269rem;
+    padding: 0.625rem 2.1875rem;
+    text-decoration: none;
+    height: 2.625rem;
+    border: 0.0625rem;
+    width: 9.4375rem
+}
+
+.inner-container {
+    margin: 0 1.625rem;
+}
+
+.flex-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 1rem;
+}
+
+/* header */
+.heading img,
+footer .heading img {
+    margin-top: 1.5rem;
+}
+
+.heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.625rem;
+    margin-bottom: 1.1875rem;
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    text-align: center;
+    padding: 1rem;
+    gap: 1rem;
+}
+
+header .nav a,
+footer .nav a {
+    text-decoration: none;
+    color: var(--dark);
+    padding: 0.5rem 1rem;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.nav a:hover {
+    color: var(--accent);
+}
+
+.logo {
+    height: 48px;
+    width: auto;
+    margin-left: 0.5rem;
+}
+
+/* Make navigation horizontal on wider screens */
+.nav {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+/* Main */
+main {
+    display: flex;
+    flex-direction: column;
+}
+
+/* AboutUs */
+.about-us,
+.good-health {
+    display: flex;
+    justify-content: center;
+    flex-flow: column nowrap;
+    text-align: left;
+}
+
+.good-health-info {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.good-health h2 {
+    font-size: 4rem;
+    text-align: center;
+    width: 100%;
+    margin-bottom: unset;
+}
+
+.good-health p {
+    margin-bottom: 0.1rem;
+}
+
+.good-health-info div p:first-child {
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.good-health img,
+.about-us-2 img {
+    margin-top: 1.25rem;
+}
+
+.about-us-2-first-img {
+    width: 100%;
+}
+
+.about-us-2 {
+    background-color: var(--anchortile);
+    padding: 3rem 1.75rem;
+}
+
+.about-us-2 p,
+.about-us-2 h2 {
+    color: var(--white);
+    text-align: left;
+    margin-bottom: unset;
+}
+
+.about-us-2-style a {
+    background-color: var(--white);
+    color: var(--anchortile);
+}
+
+.about-us-2-style a:hover {
+    color: var(--dark);
+}
+
+.about-us a {
+    background-color: var(--anchortile);
+    color: var(--white);
+}
+
+.about-us a:hover {
+    color: var(--dark)
+}
+
+.about-us img {
+    order: 0;
+    margin-top: 1.25rem;
+    width: 100%;
+}
+
+/* Why Us */
+.whyus {
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.why-us h2 {
+    text-align: left;
+}
+
+.why-us-mini {
+    display: flex;
+    flex-direction: column;
+    padding-right: 6.8438rem
+}
+
+.why-us-mini .small-logo div p:last-child {
+    font-weight: bold;
+
+}
+
+.why-us-mini .small-logo div p {
+    line-height: .5rem;
+}
+
+.small-logo {
+    display: flex;
+    gap: .2625rem;
+}
+
+.why-us-mini .small-logo {
+    align-items: center;
+}
+
+.small-logo img {
+    height: .8125rem;
+    width: .8125rem;
+}
+
+.section-images,
+.section-images-bkg {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 2.5rem;
+    box-sizing: border-box;
+    border: 1rem;
+    padding: 1.2813rem;
+}
+
+.section-images img,
+.section-images-bkg img {
+    height: auto;
+    display: block;
+}
+
+.section-images-bkg {
+    background-color: var(--anchortile);
+}
+
+.section-images-bkg .last-p {
+    text-align: center;
+    color: var(--white);
+}
+
+.section-images-bkg h2 {
+    color: var(--white);
+    margin-top: 1.125rem;
+}
+
+.white-bkg div p:first-of-type {
+    font-weight: bold
+}
+
+.white-bkg div {
+    background-color: var(--white);
+    padding: 1.375rem 0 1.375rem 1.375rem;
+    line-height: 0.5rem;
+}
+
+.white-bkg {
+    margin-bottom: 1rem;
+}
+
+.health-care p:last-child {
+    text-align: center;
+}
+
+.health-care .tile p {
+    text-align: left;
+}
+
+.health-care h2 {
+    padding: 1.25rem 4rem;
+}
+
+.health-care .tile {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 1.875rem 1.9375rem
+}
+
+.health-care {
+    padding: 1rem;
+    gap: 1rem;
+}
+
+/* What We Offer */
+.offer p {
+    text-align: left;
+}
+
+.offer {
+    display: flex;
+    flex-direction: column;
+}
+
+.tile>* {
+    display: flex;
+    text-align: left;
+}
+
+.tile {
+    background-color: var(--tiles);
+    padding: 1.875rem 1.9312rem 1.9019rem;
+    margin-bottom: 1.25rem;
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark);
+}
+
+footer p {
+    color: var(--white);
+}
+
+footer h4 {
+    margin-top: 4rem;
+    color: var(--white);
+}
+
+.contact .contact-direct p:first-child,
+.contact .nav p {
+    font-size: 1.125rem;
+    font-weight: bold;
+    height: 1.5625rem;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    white-space: nowrap;
+    line-height: 0.5;
+    text-align: center;
+}
+
+footer .nav a {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    color: var(--white);
+}
+
+footer .nav-a {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 2rem;
+}
+
+.footer-small-logo {
+    display: flex;
+    gap: .5625rem;
+    align-items: baseline;
+    justify-content: center;
+}
+
+/* Media Queries */
+@media (min-width: 835px) {
+    .inner-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    header .inner-container {
+        margin-top: 1.625rem;
+    }
+
+    .flex-container {
+        padding-right: 1rem;
+    }
+
+    .good-health {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: 1rem;
+        padding: 1.25rem;
+    }
+
+    .good-health h2 {
+        text-align: left;
+        margin-bottom: unset;
+    }
+
+    .good-health-info {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .good-health-info div p:first-child {
+        text-align: left;
+    }
+
+    .good-health-first-img,
+    .about-us-2-first-img,
+    .why-us-first-img {
+        min-width: 50%;
+    }
+
+    .good-health-first-img {
+        display: flex;
+        margin-top: 3.1875rem;
+        padding-bottom: 1.5rem;
+    }
+
+    .about-us-2-first-img {
+        display: flex;
+        margin-top: 2rem;
+        align-items: center;
+        border: 1rem;
+    }
+
+    .about-us-2 {
+        display: flex;
+        gap: 1rem;
+        align-content: center;
+    }
+
+    .why-us-first-img {
+        display: flex;
+        margin-top: 1rem
+    }
+
+    .why-us-mini .small-logo {
+        margin-top: 0;
+        white-space: nowrap;
+        padding-bottom: 1rem;
+    }
+
+    .small-logo div p {
+        display: flex;
+        white-space: nowrap;
+        line-height: 0.5;
+    }
+
+    .why-us {
+        display: flex;
+        align-items: flex-start;
+        white-space: wrap;
+        padding: 4rem;
+        gap: 1rem;
+    }
+
+    .why-us h2,
+    .why-us p {
+        margin-top: 0;
+        align-items: flex-start;
+    }
+
+    .why-us-1 {
+        display: flex;
+        flex-direction: column;
+        align-self: flex-start;
+        justify-content: flex-start;
+        margin-top: 0
+    }
+
+    .section-images {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .section-images img {
+        width: calc((100% / 2) - (1rem / 2));
+        height: auto;
+        padding: 1rem;
+        display: flex;
+    }
+
+    .section-images-bkg {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 1rem;
+        padding: 2rem;
+    }
+
+    .section-images-bkg .white-bkg {
+        width: calc((100% / 2) - (1rem / 2));
+        display: flex;
+        overflow: hidden;
+        flex-direction: column;
+    }
+
+    .section-images-bkg p {
+        line-height: 0.5;
+    }
+
+    .section-images-bkg .last-p,
+    .health-care p:last-child {
+        width: 100%;
+        text-align: right;
+    }
+
+    .tile {
+        width: calc((100% / 2) - (1rem / 2));
+        box-sizing: border-box;
+    }
+
+    .health-care {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .health-care .tile p {
+        text-align: left;
+    }
+
+    .health-care .tile {
+        width: calc((100% / 3) - (2rem / 3));
+    }
+
+    .contact {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between
+    }
+
+    .contact-direct {
+        text-align: left;
+    }
+
+    .contact .nav {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .footer-small-logo {
+        display: flex;
+        justify-content: left;
+    }
+
+    footer .inner-container {
+        display: flex;
+        flex-direction: column
+    }
+
+    @media (min-width: 1404px) {
+        .tile {
+            width: calc((100% / 3) - (2rem / 3));
+        }
+
+        .inner-container {
+            padding: 0 8.25rem;
+        }
+
+        .nav {
+            display: flex;
+            flex-direction: row;
+            gap: 0.5rem;
+            padding: 0
+        }
+
+        header .nav a {
+            padding: 0.3rem 0.8rem;
+            width: auto;
+            margin-top: 0;
+        }
+
+        header .flex-container .nav:first-child {
+            display: flex;
+            flex-direction: row-reverse;
+        }
+
+        .about-us {
+            display: flex;
+            flex-direction: row;
+            gap: 2rem;
+            align-items: flex-start;
+        }
+
+        .about-us h2 {
+            text-align: left;
+        }
+
+        .good-health {
+            flex-direction: row-reverse;
+            padding-right: 0.5rem;
+        }
+
+        .good-health-1 {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: center;
+            gap: 3rem;
+        }
+
+        .good-health-1 h2 {
+            line-height: 5rem;
+        }
+
+        .good-health-info {
+            color: var(--dark);
+            padding-left: 1rem;
+        }
+
+        .good-health-info div {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 1rem;
+            align-items: flex-start;
+            border-left-style: solid;
+            border-left-color: var(--dark);
+            margin-right: 2rem;
+            height: 3rem
+        }
+
+        .good-health-info div p {
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .about-us-2-style {
+            margin-top: 4.6875rem
+        }
+
+        .about-us-2 p,
+        .about-us-2 h2 {
+            margin-bottom: unset;
+        }
+
+        .about-us-2 {
+            padding: 0 8.25rem 3.75rem 7.9375rem;
+        }
+
+        .why-us-1 {
+            margin-top: 8.5625rem;
+        }
+
+        .section-images-bkg .white-bkg {
+            width: calc((100% / 4) - (3rem / 4));
+        }
+
+        .section-images-bkg {
+            padding: 3.75rem 8.3019rem 3.75rem 8.4375rem;
+        }
+
+        .section-images-bkg h2 {
+            margin-top: 0;
+        }
+
+        .health-care {
+            gap: 1rem;
+        }
+
+        .offer {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .offer h2 {
+            text-align: center;
+        }
+
+        .offer-text {
+            display: flex;
+            flex-direction: row;
+            gap: 1.5rem;
+        }
+
+        .offer-text p {
+            text-align: left;
+        }
+
+        .section-images {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .section-images img {
+            width: calc((100% / 4) - (3rem / 4));
+            height: auto;
+            object-fit: cover;
+        }
+
+        footer .heading {
+            display: flex;
+            justify-content: left;
+        }
+
+        footer .nav {
+            display: flex;
+            justify-content: right;
+            flex-direction: row;
+            text-align: right;
+        }
+    }
+}
